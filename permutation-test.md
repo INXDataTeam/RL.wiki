@@ -18,4 +18,4 @@ If the null hypothesis is true the shuffled data sets should look like the real 
 
 The ranking of the real test statistic among the shuffled test statistics gives a p-value 
 
-https://cran.r-project.org/web/packages/permute/permute.pdf[[https://cran.r-project.org/web/packages/permute/permute.pdf][R permute package]]
+[R permute package](https://cran.r-project.org/web/packages/permute/permute.pdf)
